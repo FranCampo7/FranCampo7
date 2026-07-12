@@ -30,7 +30,7 @@ Busco oportunidades **freelance**, colaboraciones o roles **Junior / Mid Fronten
 
 **Nova Codding** (Portfolio / Proyecto Personal)
 - Mi espacio para mostrar proyectos y servicios.
-- [Ver repositorio](https://github.com/FranCampo7) | [Ver sitio web](https://novacodding.netlify.app/)
+- [Ver repositorio](https://github.com/FranCampo7/NovaCodding) | [Ver sitio web](https://novacodding.netlify.app/)
 
 ### Tecnologías
 `HTML` `CSS` `JavaScript` `React` `Node.js` `Prisma` `C#` `.NET` `Git` `GitHub` `Netlify` `EmailJS` `Responsive Design`
