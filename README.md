@@ -16,12 +16,12 @@ Busco oportunidades **freelance**, colaboraciones o roles **Junior / Mid Fronten
 **🚀 Cafuné Cosmética Natural** (Freelance)
 - Tienda online completa con carrito lateral, checkout de 3 pasos, filtros, buscador, galería de productos y EmailJS.
 - Tecnologías: HTML, CSS, Vanilla JS + Responsive Design.
-- [Ver repositorio](https://github.com/FranCampo7/Cafune-Web) | [Ver sitio web](https://cafunecosmeticanatural.com/)
+- [Ver repositorio](https://github.com/FranCampo7/Cafune-Web/tree/master) | [Ver sitio web](https://cafunecosmeticanatural.com/)
 
 **🌙 Noctilunio** (Freelance)
-- Proyecto freelance de sitio web.
-- Tecnologías: HTML, CSS, JavaScript.
-- [Ver repositorio](https://github.com/FranCampo7/Noctilunio) | [Ver sitio web](https://noctilunio.netlify.app/)
+- Sitio oficial de una banda: galerías de fotos, visor de fanzine en PDF, reproductor de audio y merch con pedidos por mail. SPA sin frameworks.
+- Tecnologías: HTML, CSS, JavaScript, PDF.js, EmailJS, Web3Forms.
+- [Ver repositorio](https://github.com/FranCampo7/Noctilunio) | [Ver sitio web](https://noctilunio.musica.ar/)
 
 **Unalome** (Fullstack)
 - Plataforma educativa completa para Instituto Unalome.
