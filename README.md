@@ -1,6 +1,6 @@
 ¡Hola! 👋 Soy **Francisco Campodónico**
 
-**Desarrollador Full Stack Junior** | Sitios y aplicaciones web simples, funcionales y bien terminados.
+**DDesarrollador Full Stack Junior** · React, Node.js, PostgreSQL
 
 ---
 
